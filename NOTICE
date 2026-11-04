@@ -1,0 +1,7 @@
+Code and documentation: MIT, see LICENSE.
+
+Source Serif 4 and Source Sans 3 fonts in newspaper_typesetter/fonts: Adobe, SIL Open Font License 1.1, notices beside the font files. Sources: https://github.com/adobe-fonts/source-serif and https://github.com/adobe-fonts/source-sans
+
+examples/knoxville is a fictional private birthday parody. The Knoxville News Sentinel name and masthead are third-party branding, not licensed under this project's MIT license; the masthead is a reference-derived raster and no affiliation or endorsement is claimed. The harbor photograph is an AI-generated illustration and is labeled as such in the edition. examples/civic-record uses no third-party branding.
+
+Dependencies (Typst, pypdf, pypdfium2/PDFium, Pillow) are installed separately and keep their own licenses.

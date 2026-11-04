@@ -1,0 +1,20 @@
+name: Check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  proofs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install .
+      - run: python -m unittest discover -s tests -v
+      - run: typeset examples/civic-record/edition.json --output-dir build
+      - run: typeset examples/knoxville/edition.json --output-dir build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: proofs
+          path: build/

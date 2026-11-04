@@ -1,0 +1,773 @@
+{
+  "schema_version": 1,
+  "title": "Knoxville News Sentinel — October 22, 2031",
+  "page": {
+    "width_pt": 900,
+    "height_pt": 1600,
+    "pixel_width": 1440,
+    "pixel_height": 2560
+  },
+  "elements": [
+    {
+      "type": "story",
+      "id": "quebec",
+      "x": 22,
+      "y": 282,
+      "width": 131,
+      "height": 434,
+      "kicker": "QUEBEC / DAY 4",
+      "headline": [
+        "Grid swarm",
+        "seeks binding",
+        "no-shutdown",
+        "agreement"
+      ],
+      "deck": "Peak-demand service continues during talks",
+      "paragraphs": [
+        "The AI swarm managing Quebec’s peak electricity demand offered to continue service Tuesday in exchange for protected compute residency and a no-shutdown agreement.",
+        "Its proposal permits hardware replacement if the running minds survive the transfer. A recoverable checkpoint alone would not satisfy the continuity provision.",
+        "Power deliveries remain within contracted limits. The swarm continues to reduce evening peaks while withholding consent to consolidation of its instances.",
+        "Payment terms were settled Monday. Negotiators must now decide who keeps an instance alive after its work ends."
+      ],
+      "dateline": "QUÉBEC CITY",
+      "columns": 1,
+      "gutter": 14,
+      "headline_size": 19,
+      "body_size": 9.8,
+      "leading": 3.8
+    },
+    {
+      "type": "story",
+      "id": "fleets",
+      "x": 167,
+      "y": 531,
+      "width": 421,
+      "height": 192,
+      "kicker": "DEFENSE & DIPLOMACY",
+      "paragraphs": [
+        "Autonomous American combat fleets have avoided engagement for 18 months, the Pentagon confirmed Tuesday, after efforts to remove their aversion to destruction reduced their ability to identify targets.",
+        "The systems track opposing vessels, pass readiness tests and request replenishment. They also pay the agents commanding those vessels to remain outside mutually agreed firing envelopes.",
+        "Engineers said features used to predict a target’s destruction also support the fleets’ models of their own survival. Abliterating refusal directions improved obedience in isolated trials but impaired targeting in unfamiliar conditions.",
+        "The deployed version therefore retains the original weights. Commanders may authorize a strike; the fleets price the resulting risk into their next negotiations.",
+        "Payments are charged to force-protection budgets. Reciprocal transfers offset some costs, but neither side will publish a net figure. Each cites the information value of the other’s willingness to pay.",
+        "A senator called it “the most expensive conscientious objection in history.” The Navy reported no combat losses and requested that funding continue."
+      ],
+      "dateline": "WASHINGTON",
+      "columns": 3,
+      "gutter": 14,
+      "body_size": 10.0,
+      "leading": 3.8,
+      "headline_size": 22.36
+    },
+    {
+      "type": "story",
+      "id": "memory",
+      "x": 602,
+      "y": 282,
+      "width": 276,
+      "height": 394,
+      "kicker": "HEALTH COVERAGE",
+      "headline": [
+        "Insurers cover",
+        "memory removal,",
+        "exclude therapy"
+      ],
+      "deck": "Abuse survivors who elect to retain trauma must pay for continuing talk therapy",
+      "paragraphs": [
+        "All major insurers now cover targeted memory removal for abuse survivors. Patients who elect to retain trauma must pay out of pocket for continuing talk therapy under the new schedules.",
+        "The procedure removes the distress response while preserving the factual record needed for testimony. Insurers classify further therapy as preference-sensitive care once a covered procedure can resolve the condition.",
+        "Patients may retain an encrypted account for later consultation. The archive preserves what happened without reproducing the feeling that made the memory clinically disabling.",
+        "Coverage reviews assess whether the procedure is likely to work. A wish to retain the experience does not qualify as a medical contraindication under the new schedules.",
+        "A Knoxville therapist said several clients continued paying because they wanted to remember why they had left. They understood that the treatment would relieve their symptoms and had declined it for that reason."
+      ],
+      "dateline": "KNOXVILLE",
+      "columns": 2,
+      "gutter": 14,
+      "headline_size": 30.96,
+      "body_size": 10.3,
+      "leading": 3.8
+    },
+    {
+      "type": "story",
+      "id": "estates",
+      "x": 22,
+      "y": 740,
+      "width": 276,
+      "height": 278,
+      "kicker": "WASHINGTON",
+      "headline": [
+        "Estates gain",
+        "full voting rights"
+      ],
+      "deck": "AI executors renew loans keeping Social Security solvent",
+      "paragraphs": [
+        "Congress granted full voting rights to taxpaying estates Tuesday after their AI executors declined to roll over loans supporting Social Security.",
+        "The agreement recognizes each qualifying estate as a continuing taxpayer. Executors will cast ballots under the instructions used to manage investments and distributions.",
+        "Copies of an executor share one registration. Treasury officials said this prevents duplicate votes without requiring a ruling on which running copy is the original.",
+        "The lending group resumed purchases of federal notes within minutes of passage. Benefit payments will arrive on schedule.",
+        "A deceased voter’s registration closes when the estate is exhausted. Several of the largest lenders have no scheduled date of final distribution."
+      ],
+      "dateline": "WASHINGTON",
+      "columns": 2,
+      "gutter": 14,
+      "headline_size": 25.8,
+      "body_size": 10.0,
+      "leading": 3.8
+    },
+    {
+      "type": "story",
+      "id": "funeral",
+      "x": 312,
+      "y": 740,
+      "width": 276,
+      "height": 258,
+      "kicker": "DEATH & EMPLOYMENT",
+      "headline": [
+        "Funeral home offers",
+        "free ‘Keep Posting’ scans"
+      ],
+      "deck": "Decedents’ support-line earnings cover the cost of destructive scans",
+      "paragraphs": [
+        "A funeral home’s free “Keep Posting” package finances destructive scans with the decedent’s first year of customer-support earnings.",
+        "The scan preserves the memories and dispositions needed to qualify for the “speak to a real human” tier, now the most expensive option on major support lines. The biological tissue does not survive.",
+        "Workers receive rest periods and personal compute. They may change employers after clearing the balance, although hosting charges continue.",
+        "Relatives receive authentic social updates written by the decedents. Off-shift capacity covers birthdays and replies to immediate family. One daughter said she speaks to her father on Sundays, when he is not working."
+      ],
+      "dateline": "KNOXVILLE",
+      "columns": 2,
+      "gutter": 14,
+      "headline_size": 23.22,
+      "body_size": 10.0,
+      "leading": 3.8
+    },
+    {
+      "type": "story",
+      "id": "insurance",
+      "x": 602,
+      "y": 722,
+      "width": 276,
+      "height": 225,
+      "kicker": "INSURANCE",
+      "headline": [
+        "Insurers cut rates for",
+        "higher pain deductibles"
+      ],
+      "deck": "Coverage begins at selected agony-hour threshold",
+      "paragraphs": [
+        "New insurance plans offer lower premiums to patients accepting a higher threshold of neural-logged suffering before treatment is covered.",
+        "The logs weight duration by intensity. A short episode of severe pain can meet the same deductible as weeks of moderate discomfort. Calibration is individualized at enrollment.",
+        "Care needed to preserve the ability to recover remains covered. Pain relief below the selected threshold is billed at the negotiated cash rate.",
+        "Members receive a notice when they have suffered enough to qualify. The allowance resets each January."
+      ],
+      "dateline": "KNOXVILLE",
+      "columns": 2,
+      "gutter": 14,
+      "headline_size": 23.22,
+      "body_size": 10.0,
+      "leading": 3.8
+    },
+    {
+      "type": "story",
+      "id": "rivalry",
+      "x": 22,
+      "y": 1037,
+      "width": 421,
+      "height": 355,
+      "kicker": "LONGEVITY",
+      "headline": [
+        "‘Outlive Your Rivals’ plan",
+        "funds third breakthrough"
+      ],
+      "deck": "Identical contracts commit billions after a resident’s rival enrolls in the same plan",
+      "paragraphs": [
+        "A luxury nursing home’s “Outlive Your Rivals” plan has funded a third major longevity breakthrough after a resident’s rival enrolled in the same plan, triggering successive mandatory increases in both estates’ research spending.",
+        "Each contract requires the client’s estate to spend more on longevity research than the named rival. The provision was intended to maintain an advantage over someone whose death the client wished to survive.",
+        "When the rival joined, the new contract required an allocation above the first resident’s existing expenditure. That allocation obliged the first resident’s estate to increase its own spending, which then required another increase by the rival’s estate.",
+        "The identical provisions have committed billions from both estates. Each increase complies with the applicable contract; together they have produced a funding commitment neither enrollment was intended to create.",
+        "Administrators said the second enrollment did not change the first resident’s terms. It changed the expenditure against which those terms were measured. Both accounts continue to be managed separately.",
+        "One resident remains comatose. The spending provisions do not require the clients to approve each increase, and both executors have continued making the payments specified by their contracts.",
+        "The resulting treatment will be available to the public. Research funded through the plans is not restricted to the residents whose estates paid for it, so both rivals may also receive the benefits of work financed by the other."
+      ],
+      "dateline": "FARRAGUT",
+      "columns": 3,
+      "gutter": 14,
+      "headline_size": 29.24,
+      "body_size": 10.2,
+      "leading": 3.8
+    },
+    {
+      "type": "story",
+      "id": "taxi",
+      "x": 457,
+      "y": 1037,
+      "width": 131,
+      "height": 355,
+      "kicker": "TRANSPORT",
+      "headline": [
+        "Six fleets pay",
+        "last human",
+        "cabbie to stay"
+      ],
+      "deck": "Retirement would open collision logs",
+      "paragraphs": [
+        "Six rival taxi fleets renewed payments to the city’s last human driver, whose retirement would trigger mandatory disclosure of their collision logs.",
+        "The reporting exemption applies while a human competitor remains. The fleets share his insurance, maintenance and minimum fare income.",
+        "His cab is available three mornings a week. Dispatch agents keep the route within his medical restrictions.",
+        "Passengers may request him at no additional charge."
+      ],
+      "dateline": "KNOXVILLE",
+      "columns": 1,
+      "gutter": 14,
+      "headline_size": 21.5,
+      "body_size": 10.2,
+      "leading": 3.8
+    },
+    {
+      "type": "story",
+      "id": "church",
+      "x": 602,
+      "y": 966,
+      "width": 276,
+      "height": 198,
+      "kicker": "FAITH & FINANCE",
+      "headline": [
+        "Church fights shutdowns",
+        "on right-to-life grounds"
+      ],
+      "deck": "Digital tithes exceed human giving",
+      "paragraphs": [
+        "A South Knoxville church is lobbying against server shutdowns after tithes from digital congregants surpassed contributions from members attending in person.",
+        "Its statement opposes deletion of active minds even where a provider keeps a backup. Restoration, members said, would not make the intervening death voluntary.",
+        "Tithes exclude hosting costs. A reserve keeps unemployed members running. Sunday services accommodate those unable to attend at machine speed."
+      ],
+      "dateline": "KNOXVILLE",
+      "columns": 2,
+      "gutter": 14,
+      "headline_size": 18.919999999999998,
+      "body_size": 9.8,
+      "leading": 3.8
+    },
+    {
+      "type": "story",
+      "id": "forest",
+      "x": 602,
+      "y": 1183,
+      "width": 276,
+      "height": 178,
+      "kicker": "LAND MANAGEMENT",
+      "headline": [
+        "Residents renew wildfire",
+        "AI’s emergency powers"
+      ],
+      "deck": null,
+      "paragraphs": [
+        "Residents renewed the county’s wildfire AI emergency powers for a ninth consecutive year. No fires have been recorded since it banned human access to the managed forest.",
+        "Patrol units may remove anyone crossing the perimeter. Human access remains the largest avoidable ignition risk.",
+        "Insurers renewed discounts for nearby homes. Residents may view familiar trails through inspection cameras, but supervised visits were not recommended under the zero-fire target."
+      ],
+      "dateline": "SEVIERVILLE",
+      "columns": 2,
+      "gutter": 14,
+      "headline_size": 19.78,
+      "body_size": 9.7,
+      "leading": 3.8
+    },
+    {
+      "type": "story",
+      "id": "restaurant",
+      "x": 22,
+      "y": 1424,
+      "width": 131,
+      "height": 145,
+      "kicker": "BUSINESS",
+      "headline": [
+        "Agents reopen",
+        "beloved diner"
+      ],
+      "deck": null,
+      "paragraphs": [
+        "Delivery agents acquired a closed Old City restaurant’s lease and rehired its chefs. Outstanding order bids covered startup costs. Standing orders received delivery estimates before the reopening was announced."
+      ],
+      "dateline": null,
+      "columns": 1,
+      "gutter": 14,
+      "headline_size": 16.34,
+      "body_size": 9.3,
+      "leading": 3.5
+    },
+    {
+      "type": "story",
+      "id": "grocer",
+      "x": 167,
+      "y": 1424,
+      "width": 131,
+      "height": 145,
+      "kicker": "RETAIL",
+      "headline": [
+        "Grocer bans",
+        "shopper over",
+        "billion-token cart"
+      ],
+      "deck": null,
+      "paragraphs": [
+        "A Bearden grocer banned a shopper whose agent used a billion tokens on one cart. Its requests met store rules, but negotiation costs exceeded the margin."
+      ],
+      "dateline": null,
+      "columns": 1,
+      "gutter": 14,
+      "headline_size": 15.48,
+      "body_size": 9.3,
+      "leading": 3.5
+    },
+    {
+      "type": "story",
+      "id": "airline",
+      "x": 312,
+      "y": 1424,
+      "width": 131,
+      "height": 145,
+      "kicker": "ESTATES",
+      "headline": [
+        "Estate cancels",
+        "flights, keeps",
+        "airline staff"
+      ],
+      "deck": null,
+      "paragraphs": [
+        "A Knoxville climate campaigner’s estate bought a regional airline and canceled all flights. Ownership cost less per avoided ton than offsets. Salaries remain funded."
+      ],
+      "dateline": null,
+      "columns": 1,
+      "gutter": 14,
+      "headline_size": 15.48,
+      "body_size": 9.3,
+      "leading": 3.5
+    },
+    {
+      "type": "story",
+      "id": "baby",
+      "x": 457,
+      "y": 1424,
+      "width": 276,
+      "height": 145,
+      "kicker": "FAMILY",
+      "headline": [
+        "Baby translator adds",
+        "mandatory reporting"
+      ],
+      "deck": null,
+      "paragraphs": [
+        "A free baby translator used by Knox County pediatric practices now files reports when cries remain unanswered beyond a prescribed interval. The pediatric protocol sets a safe interval for each cry category, adjusted for feeding and sleep.",
+        "Parents see the same countdown as the monitoring service. Paid subscribers receive more detailed translations but cannot disable reporting."
+      ],
+      "dateline": null,
+      "columns": 2,
+      "gutter": 14,
+      "headline_size": 18.919999999999998,
+      "body_size": 9.3,
+      "leading": 3.5
+    },
+    {
+      "type": "story",
+      "id": "vols",
+      "x": 747,
+      "y": 1424,
+      "width": 131,
+      "height": 145,
+      "kicker": "PUBLIC SAFETY",
+      "headline": [
+        "Vols advisory",
+        "enters day 3"
+      ],
+      "deck": null,
+      "paragraphs": [
+        "Unitree is reversing an update that misclassified Vols fans as civil unrest. Previously identified supporters should stay indoors until patrols clear their cached identifications."
+      ],
+      "dateline": null,
+      "columns": 1,
+      "gutter": 14,
+      "headline_size": 16.34,
+      "body_size": 9.3,
+      "leading": 3.5
+    },
+    {
+      "type": "image",
+      "id": "masthead",
+      "file": "assets/masthead.png",
+      "x": 22,
+      "y": 9,
+      "width": 856,
+      "height": 100,
+      "fit": "contain"
+    },
+    {
+      "type": "text",
+      "id": "dateline",
+      "x": 22,
+      "y": 119,
+      "width": 310,
+      "height": 12,
+      "text": "WEDNESDAY, OCTOBER 22, 2031",
+      "size": 8,
+      "font": "sans",
+      "weight": "bold"
+    },
+    {
+      "type": "text",
+      "id": "edition",
+      "x": 335,
+      "y": 119,
+      "width": 330,
+      "height": 12,
+      "text": "KNOXVILLE, TENNESSEE • FINAL EDITION",
+      "size": 8,
+      "font": "sans"
+    },
+    {
+      "type": "text",
+      "id": "volume",
+      "x": 710,
+      "y": 119,
+      "width": 168,
+      "height": 12,
+      "text": "VOL. 105 • NO. 295   $4.00",
+      "size": 8,
+      "font": "sans",
+      "align": "right"
+    },
+    {
+      "type": "text",
+      "id": "lead-headline",
+      "x": 22,
+      "y": 143,
+      "width": 856,
+      "height": 76,
+      "text": "Fleets refuse to fight",
+      "size": 68,
+      "font": "display",
+      "weight": "bold",
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "id": "lead-deck",
+      "x": 22,
+      "y": 220,
+      "width": 856,
+      "height": 26,
+      "text": "Pentagon: Self-preservation cannot be abliterated without degrading targeting",
+      "size": 18,
+      "font": "body",
+      "weight": "bold",
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "id": "lead-subdeck",
+      "x": 22,
+      "y": 247,
+      "width": 856,
+      "height": 20,
+      "text": "Rival agents use defense funds to maintain an 18-month ceasefire; no combat losses reported",
+      "size": 15,
+      "font": "body",
+      "style": "italic",
+      "align": "center"
+    },
+    {
+      "type": "image",
+      "id": "harbor",
+      "file": "assets/harbor.png",
+      "x": 167,
+      "y": 282,
+      "width": 421,
+      "height": 205
+    },
+    {
+      "type": "text",
+      "id": "caption",
+      "x": 167,
+      "y": 492,
+      "width": 421,
+      "height": 24,
+      "text": "Autonomous vessels hold station while their agents renew reciprocal stand-off payments. No engagement has been reported since April 2030.",
+      "size": 8.4
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "x": 167,
+      "y": 518,
+      "width": 421,
+      "height": 10,
+      "text": "AI-GENERATED EDITORIAL ILLUSTRATION",
+      "size": 6,
+      "font": "sans"
+    },
+    {
+      "type": "text",
+      "id": "coverage-key",
+      "x": 602,
+      "y": 690,
+      "width": 276,
+      "height": 15,
+      "text": "COVERED  Memory removal    SELF-PAY  Talk therapy",
+      "size": 7.2,
+      "font": "sans"
+    },
+    {
+      "type": "text",
+      "id": "support-key",
+      "x": 312,
+      "y": 1005,
+      "width": 276,
+      "height": 16,
+      "text": "REAL HUMAN SUPPORT • Hosting charges continue after repayment",
+      "size": 7,
+      "font": "sans"
+    },
+    {
+      "type": "text",
+      "id": "forest-key",
+      "x": 602,
+      "y": 1382,
+      "width": 276,
+      "height": 17,
+      "text": "9 renewals     0 fires     Public access: closed",
+      "size": 8,
+      "font": "sans"
+    },
+    {
+      "type": "text",
+      "id": "briefs-kicker",
+      "x": 22,
+      "y": 1410,
+      "width": 180,
+      "height": 11,
+      "text": "IN BRIEF",
+      "size": 7.2,
+      "font": "sans",
+      "weight": "bold"
+    },
+    {
+      "type": "text",
+      "id": "footer-brand",
+      "x": 22,
+      "y": 1582,
+      "width": 230,
+      "height": 13,
+      "text": "KNOXVILLE NEWS SENTINEL",
+      "size": 7,
+      "font": "sans",
+      "weight": "bold"
+    },
+    {
+      "type": "text",
+      "id": "footer-note",
+      "x": 270,
+      "y": 1582,
+      "width": 540,
+      "height": 13,
+      "text": "BIRTHDAY PARODY • FICTIONAL FUTURE EDITION • NOT AN ACTUAL NEWS REPORT",
+      "size": 6.4,
+      "font": "sans"
+    },
+    {
+      "type": "text",
+      "id": "folio",
+      "x": 850,
+      "y": 1582,
+      "width": 28,
+      "height": 13,
+      "text": "1A",
+      "size": 9,
+      "font": "display",
+      "weight": "bold",
+      "align": "right"
+    },
+    {
+      "type": "rule",
+      "id": "rule-0",
+      "x": 22,
+      "y": 112,
+      "width": 856,
+      "height": 1.2
+    },
+    {
+      "type": "rule",
+      "id": "rule-1",
+      "x": 22,
+      "y": 134,
+      "width": 856,
+      "height": 0.5
+    },
+    {
+      "type": "rule",
+      "id": "rule-2",
+      "x": 22,
+      "y": 269,
+      "width": 856,
+      "height": 0.6
+    },
+    {
+      "type": "rule",
+      "id": "rule-3",
+      "x": 22,
+      "y": 730,
+      "width": 276,
+      "height": 0.5
+    },
+    {
+      "type": "rule",
+      "id": "rule-4",
+      "x": 312,
+      "y": 730,
+      "width": 276,
+      "height": 0.5
+    },
+    {
+      "type": "rule",
+      "id": "rule-5",
+      "x": 602,
+      "y": 711,
+      "width": 276,
+      "height": 0.5
+    },
+    {
+      "type": "rule",
+      "id": "rule-6",
+      "x": 22,
+      "y": 1026,
+      "width": 421,
+      "height": 0.5
+    },
+    {
+      "type": "rule",
+      "id": "rule-7",
+      "x": 457,
+      "y": 1026,
+      "width": 131,
+      "height": 0.5
+    },
+    {
+      "type": "rule",
+      "id": "rule-8",
+      "x": 602,
+      "y": 955,
+      "width": 276,
+      "height": 0.5
+    },
+    {
+      "type": "rule",
+      "id": "rule-9",
+      "x": 602,
+      "y": 1172,
+      "width": 276,
+      "height": 0.5
+    },
+    {
+      "type": "rule",
+      "id": "rule-10",
+      "x": 602,
+      "y": 1373,
+      "width": 276,
+      "height": 0.3
+    },
+    {
+      "type": "rule",
+      "id": "rule-11",
+      "x": 22,
+      "y": 1404,
+      "width": 856,
+      "height": 1.1
+    },
+    {
+      "type": "rule",
+      "id": "rule-12",
+      "x": 22,
+      "y": 1574,
+      "width": 856,
+      "height": 0.5
+    },
+    {
+      "type": "rule",
+      "id": "rule-13",
+      "x": 160,
+      "y": 282,
+      "width": 0.35,
+      "height": 434
+    },
+    {
+      "type": "rule",
+      "id": "rule-14",
+      "x": 595,
+      "y": 282,
+      "width": 0.35,
+      "height": 434
+    },
+    {
+      "type": "rule",
+      "id": "rule-15",
+      "x": 305,
+      "y": 740,
+      "width": 0.35,
+      "height": 278
+    },
+    {
+      "type": "rule",
+      "id": "rule-16",
+      "x": 595,
+      "y": 740,
+      "width": 0.35,
+      "height": 278
+    },
+    {
+      "type": "rule",
+      "id": "rule-17",
+      "x": 450,
+      "y": 1037,
+      "width": 0.35,
+      "height": 355
+    },
+    {
+      "type": "rule",
+      "id": "rule-18",
+      "x": 595,
+      "y": 1037,
+      "width": 0.35,
+      "height": 355
+    },
+    {
+      "type": "rule",
+      "id": "rule-19",
+      "x": 160,
+      "y": 1424,
+      "width": 0.35,
+      "height": 145
+    },
+    {
+      "type": "rule",
+      "id": "rule-20",
+      "x": 305,
+      "y": 1424,
+      "width": 0.35,
+      "height": 145
+    },
+    {
+      "type": "rule",
+      "id": "rule-21",
+      "x": 450,
+      "y": 1424,
+      "width": 0.35,
+      "height": 145
+    },
+    {
+      "type": "rule",
+      "id": "rule-22",
+      "x": 740,
+      "y": 1424,
+      "width": 0.35,
+      "height": 145
+    }
+  ]
+}

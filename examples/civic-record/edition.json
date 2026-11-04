@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "title": "The Civic Record — fictional demonstration edition",
+  "page": {
+    "width_pt": 720,
+    "height_pt": 1080,
+    "pixel_width": 1440,
+    "pixel_height": 2160
+  },
+  "elements": [
+    {
+      "id": "motto",
+      "type": "text",
+      "x": 24,
+      "y": 16,
+      "width": 672,
+      "height": 13,
+      "text": "INDEPENDENT REPORTING • PUBLIC LIFE • THE RIVERTON VALLEY",
+      "size": 8,
+      "font": "sans",
+      "align": "center"
+    },
+    {
+      "id": "masthead",
+      "type": "text",
+      "x": 24,
+      "y": 34,
+      "width": 672,
+      "height": 62,
+      "text": "The Civic Record",
+      "size": 54,
+      "font": "display",
+      "weight": "bold",
+      "align": "center"
+    },
+    {
+      "id": "masthead-rule",
+      "type": "rule",
+      "x": 24,
+      "y": 97,
+      "width": 672,
+      "height": 1.4
+    },
+    {
+      "id": "date",
+      "type": "text",
+      "x": 24,
+      "y": 104,
+      "width": 280,
+      "height": 12,
+      "text": "WEDNESDAY, OCTOBER 28, 2026",
+      "size": 8,
+      "font": "sans",
+      "weight": "bold"
+    },
+    {
+      "id": "edition",
+      "type": "text",
+      "x": 305,
+      "y": 104,
+      "width": 230,
+      "height": 12,
+      "text": "RIVERTON • MORNING EDITION",
+      "size": 8,
+      "font": "sans",
+      "align": "center"
+    },
+    {
+      "id": "price",
+      "type": "text",
+      "x": 550,
+      "y": 104,
+      "width": 146,
+      "height": 12,
+      "text": "VOL. 18 • NO. 246   $2",
+      "size": 8,
+      "font": "sans",
+      "align": "right"
+    },
+    {
+      "id": "dateline-rule",
+      "type": "rule",
+      "x": 24,
+      "y": 120,
+      "width": 672,
+      "height": 0.5
+    },
+    {
+      "id": "transit",
+      "type": "story",
+      "x": 24,
+      "y": 132,
+      "width": 398,
+      "height": 338,
+      "kicker": "TRANSPORTATION",
+      "headline": [
+        "Late buses will link jobs",
+        "to the neighborhoods"
+      ],
+      "headline_size": 31,
+      "headline_weight": "bold",
+      "deck": "Council approves a yearlong trial after workers describe missed connections",
+      "deck_size": 11,
+      "paragraphs": [
+        "Riverton will extend evening bus service on three routes next month, giving hospital, warehouse and restaurant workers a later connection home. The council approved the yearlong trial Tuesday after a hearing that ran well past the last scheduled departure.",
+        "The new timetable adds trips to the north industrial district, the county hospital and the east side. Each route will meet the final downtown transfer, allowing passengers to cross the city without arranging a separate ride.",
+        "Transit director Elena Marsh said the agency chose the routes using passenger counts and interviews at workplaces. The busiest daytime line will retain its current schedule because its evening demand is lower.",
+        "Funding will come from an existing service reserve. The agency expects to hire six drivers and will publish the timetable once training is complete. Current drivers may apply for the later shifts before the remaining assignments are filled.",
+        "For dishwasher Luis Ortega, the change would end a nightly walk from the downtown terminal. His shift finishes after the last eastbound bus. He told council members that a dependable trip mattered more than a faster one.",
+        "The trial includes a review after six months. Staff will track completed trips, missed connections and the cost of each passenger journey. Riders will also be able to report problems by telephone and on paper forms at the terminal.",
+        "Council members asked the agency to keep those reports separate from the raw passenger totals. A nearly empty trip, they said, may still be the only practical way home for the people aboard."
+      ],
+      "columns": 3,
+      "gutter": 14,
+      "body_size": 9.4,
+      "leading": 3.5,
+      "paragraph_gap": 3,
+      "indent": 9.4,
+      "header_gap": 4
+    },
+    {
+      "id": "library",
+      "type": "story",
+      "x": 436,
+      "y": 132,
+      "width": 260,
+      "height": 338,
+      "kicker": "NEIGHBORHOODS",
+      "headline": [
+        "Library gets room",
+        "for a second act"
+      ],
+      "headline_size": 25,
+      "headline_weight": "bold",
+      "deck": "Former post office will house workshops and an expanded local archive",
+      "deck_size": 11,
+      "paragraphs": [
+        "The old South Street post office will become a branch library under an agreement approved by the library board Monday. The move will bring a vacant public building back into use and nearly double the branch’s floor space.",
+        "The main reading room will occupy the former sorting hall. Smaller rooms will provide space for tutoring, repair workshops and quiet study. The local history collection will move into a climate-controlled room beside the service desk.",
+        "Architects plan to retain the stone entry, brass mail slots and the clock above the loading doors. An accessible entrance will open onto the side courtyard, where a ramp will preserve the front steps.",
+        "The existing branch will remain open during construction. Books and equipment will move in stages, with a short closure announced once the new building passes its final inspections.",
+        "Library staff will hold a public meeting next Thursday to review the floor plan. Residents may suggest opening hours and programs, though the building’s layout must remain within the approved budget.",
+        "Board chair Ruth Bell said the project had a simple aim: to give people enough space to stay. The current reading tables are often full before the after-school crowd arrives."
+      ],
+      "columns": 2,
+      "gutter": 14,
+      "body_size": 9.4,
+      "leading": 3.5,
+      "paragraph_gap": 3,
+      "indent": 9.4,
+      "header_gap": 4
+    },
+    {
+      "id": "lead-divider",
+      "type": "rule",
+      "x": 429,
+      "y": 132,
+      "width": 0.4,
+      "height": 338
+    },
+    {
+      "id": "middle-rule",
+      "type": "rule",
+      "x": 24,
+      "y": 480,
+      "width": 672,
+      "height": 1
+    },
+    {
+      "id": "water",
+      "type": "story",
+      "x": 24,
+      "y": 492,
+      "width": 260,
+      "height": 284,
+      "kicker": "PUBLIC WORKS",
+      "headline": [
+        "Crews trace leaks",
+        "before winter"
+      ],
+      "headline_size": 23,
+      "headline_weight": "bold",
+      "deck": "Listening devices help target repairs on aging water mains",
+      "deck_size": 11,
+      "paragraphs": [
+        "Water crews are walking the west side before dawn this week, listening for leaks that have not yet reached the street. Small sensors placed on hydrants record the sound of escaping water while traffic is light.",
+        "The survey covers the city’s oldest cast-iron mains. Engineers compare recordings from neighboring sensors to narrow the search before a crew opens the pavement. A suspicious sound still requires a field check; pumps and passing trucks can produce similar signals.",
+        "Public works supervisor Dana Price said the aim is to make planned repairs before freezing weather turns a slow leak into an emergency. The city will post parking restrictions only after it has confirmed a work site.",
+        "Residents may notice brief changes in water pressure during testing. Crews will leave a printed notice at affected buildings before a valve is closed."
+      ],
+      "columns": 2,
+      "gutter": 14,
+      "body_size": 9.4,
+      "leading": 3.5,
+      "paragraph_gap": 3,
+      "indent": 9.4,
+      "header_gap": 4
+    },
+    {
+      "id": "market",
+      "type": "story",
+      "x": 298,
+      "y": 492,
+      "width": 260,
+      "height": 284,
+      "kicker": "LOCAL ECONOMY",
+      "headline": [
+        "Market finds a home",
+        "for the colder months"
+      ],
+      "headline_size": 22,
+      "headline_weight": "bold",
+      "deck": "Saturday stalls will move into the station freight hall",
+      "deck_size": 11,
+      "paragraphs": [
+        "The Saturday market will move indoors in November, using the old station freight hall for its first full winter season. Growers and food sellers will share the hall with a rotating group of local craftspeople.",
+        "Organizers tested the building during two rainy weekends last spring. Vendors said the broad doors made unloading easier, but customers struggled to find the entrance from the bus stop. New signs and a marked walkway are part of the winter plan.",
+        "The market will keep its usual morning hours. Fresh produce stalls will line the east wall, where outlets can serve refrigerated cases. A seating area will occupy the center of the hall, leaving clear aisles around it.",
+        "The agreement with the city runs through March. Stall fees will cover utilities and cleaning, while vendors will take turns helping with setup.",
+        "Farmer Nia Cole said winter sales would allow her to keep supplying stored roots and greenhouse greens after the outdoor market closes. She plans to bring fewer varieties each week and post a list in advance."
+      ],
+      "columns": 2,
+      "gutter": 14,
+      "body_size": 9.4,
+      "leading": 3.5,
+      "paragraph_gap": 3,
+      "indent": 9.4,
+      "header_gap": 4
+    },
+    {
+      "id": "bridge",
+      "type": "story",
+      "x": 572,
+      "y": 492,
+      "width": 124,
+      "height": 284,
+      "kicker": "ON THE RIVER",
+      "headline": [
+        "Footbridge",
+        "reopens",
+        "on Friday"
+      ],
+      "headline_size": 21,
+      "headline_weight": "bold",
+      "deck": null,
+      "deck_size": 11,
+      "paragraphs": [
+        "The Mill Lane footbridge will reopen Friday after crews finish replacing its timber deck and repairing the approach railings.",
+        "The crossing has been closed since an inspection found rot beneath several boards. Engineers said the steel frame remained sound.",
+        "Cyclists must dismount on the bridge. The parks department will add signs at both ends and trim shrubs that obscure the north approach."
+      ],
+      "columns": 1,
+      "gutter": 14,
+      "body_size": 9.4,
+      "leading": 3.5,
+      "paragraph_gap": 3,
+      "indent": 9.4,
+      "header_gap": 4
+    },
+    {
+      "id": "middle-v1",
+      "type": "rule",
+      "x": 291,
+      "y": 492,
+      "width": 0.35,
+      "height": 284
+    },
+    {
+      "id": "middle-v2",
+      "type": "rule",
+      "x": 565,
+      "y": 492,
+      "width": 0.35,
+      "height": 284
+    },
+    {
+      "id": "bottom-rule",
+      "type": "rule",
+      "x": 24,
+      "y": 786,
+      "width": 672,
+      "height": 1
+    },
+    {
+      "id": "schools",
+      "type": "story",
+      "x": 24,
+      "y": 798,
+      "width": 398,
+      "height": 235,
+      "kicker": "EDUCATION",
+      "headline": [
+        "Students bring local history to life"
+      ],
+      "headline_size": 24,
+      "headline_weight": "bold",
+      "deck": "Classroom interviews will join the public archive, with permission from each speaker",
+      "deck_size": 11,
+      "paragraphs": [
+        "At Riverton High School, local history now starts with a question students cannot answer by searching a textbook: what did this street feel like before the shops changed?",
+        "Students in Mara Chen’s history class are recording interviews with longtime residents. The project pairs old photographs with memories of workplaces, school journeys and neighborhood celebrations.",
+        "Before turning on a recorder, each student must explain how the interview may be used. Speakers can decline a question, request a correction or keep their recording out of the public collection.",
+        "The class is working with the library’s archivist to label recordings and distinguish a remembered event from a verified date. When accounts differ, students will preserve both versions and explain the uncertainty.",
+        "One group is studying the former rail yard, where many residents held their first jobs. Another is following the history of the swimming pool, using photographs donated by families.",
+        "The first listening session is planned for December. Students will present short excerpts and invite residents to add names, dates and missing details. Copies of the finished interviews will go to each participant."
+      ],
+      "columns": 3,
+      "gutter": 14,
+      "body_size": 9.4,
+      "leading": 3.5,
+      "paragraph_gap": 3,
+      "indent": 9.4,
+      "header_gap": 4
+    },
+    {
+      "id": "orchard",
+      "type": "story",
+      "x": 436,
+      "y": 798,
+      "width": 260,
+      "height": 235,
+      "kicker": "PARKS & PEOPLE",
+      "headline": [
+        "An orchard takes root",
+        "in a forgotten corner"
+      ],
+      "headline_size": 23,
+      "headline_weight": "bold",
+      "deck": "Volunteers prepare a small public plot for spring planting",
+      "deck_size": 11,
+      "paragraphs": [
+        "A wedge of land beside the recreation ground is being cleared for a community orchard. Volunteers removed litter last weekend and marked paths around the trees already growing along the boundary.",
+        "The parks department will test the soil before selecting fruit varieties. The plan favors trees that can be pruned and harvested from the ground, with enough room between them for maintenance crews.",
+        "Neighbors have offered to help with watering, but the city will remain responsible for the site. A noticeboard will explain seasonal work and list public volunteer days."
+      ],
+      "columns": 2,
+      "gutter": 14,
+      "body_size": 9.4,
+      "leading": 3.5,
+      "paragraph_gap": 3,
+      "indent": 9.4,
+      "header_gap": 4
+    },
+    {
+      "id": "bottom-v",
+      "type": "rule",
+      "x": 429,
+      "y": 798,
+      "width": 0.35,
+      "height": 235
+    },
+    {
+      "id": "footer-rule",
+      "type": "rule",
+      "x": 24,
+      "y": 1042,
+      "width": 672,
+      "height": 0.6
+    },
+    {
+      "id": "footer",
+      "type": "text",
+      "x": 24,
+      "y": 1050,
+      "width": 610,
+      "height": 14,
+      "text": "FICTIONAL DEMONSTRATION EDITION • All people, places and reporting are invented.",
+      "size": 8,
+      "font": "sans"
+    },
+    {
+      "id": "folio",
+      "type": "text",
+      "x": 650,
+      "y": 1050,
+      "width": 46,
+      "height": 14,
+      "text": "1A",
+      "size": 10,
+      "font": "display",
+      "weight": "bold",
+      "align": "right"
+    }
+  ]
+}
